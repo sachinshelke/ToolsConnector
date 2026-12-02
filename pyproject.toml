@@ -202,7 +202,7 @@ gcs-storage = ["google-cloud-storage>=2.0"]
 #                 outputSchema. Verified by inspecting the wheels.
 # No python_version marker needed: ``mcp`` needs Python >=3.10, which is the
 # package floor (decision D00000G).
-mcp = ["mcp>=1.10,<2"]
+mcp = ["mcp>=1.10,<3"]
 rest = ["starlette>=0.27", "uvicorn>=0.23"]
 
 # --- Category bundles ---
